@@ -1,0 +1,25 @@
+//PneumaticFrackingMachine/Schema_Mk2.Schema_Mk2_C
+{
+    "$schema": "https://raw.githubusercontent.com/budak7273/ContentLib_Documentation/main/JsonSchemas/CL_Schematic.json",
+    "Tier": 8,
+    "DependsOn": ["/PneumaticFrackingMachine/Schema_Mk1.Schema_Mk1_C"],
+    "ClearCost": true,
+    "Cost": [
+        {
+			"Item": "Desc_Li_MotorLightweight_C",
+			"Amount": 1000
+		},
+		{
+			"Item": "Desc_ComputerSuper_C",
+			"Amount": 500
+		},
+        {
+            "Item": "Desc_ModularFrameFused_C",
+            "Amount": 1000
+        },
+        {
+            "Item": "Desc_ModularFrameLightweight_C",
+            "Amount": 700
+        }
+    ]
+}

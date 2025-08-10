@@ -1,0 +1,28 @@
+{
+    "$schema": "https://raw.githubusercontent.com/budak7273/ContentLib_Documentation/main/JsonSchemas/CL_Recipe.json",
+    "Name": "Apple Coke Press",
+    "OverrideCategory": "Bio Refinement",
+    "Ingredients": [
+        {
+            "Item": "Desc_HeavyOilResidue_C",
+            "Amount": 2000
+        },
+        {
+            "Item": "Desc_FF_Crop_Apple_C",
+            "Amount": 12
+        }
+    ],
+    "Products": [
+        {
+            "Item": "Desc_PetroleumCoke_C",
+            "Amount": 12
+        }
+    ],
+    "ManufacturingDuration": 24,
+    "ProducedIn": [
+        "Build_Packager"
+    ],
+    "UnlockedBy": [
+        "Schematic_FF_Tier6_2_C"
+    ]
+}

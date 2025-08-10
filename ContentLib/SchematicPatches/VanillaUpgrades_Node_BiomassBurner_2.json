@@ -1,0 +1,15 @@
+//VanillaUpgrades/Research/Nodes/Power/BiomassBurner/VanillaUpgrades_Node_BiomassBurner_2.VanillaUpgrades_Node_BiomassBurner_2_C
+{
+    "$schema": "https://raw.githubusercontent.com/budak7273/ContentLib_Documentation/main/JsonSchemas/CL_Schematic.json",
+    "ClearCost": true,
+    "Cost": [
+		{
+			"Item": "Desc_ModularFrame_C",
+			"Amount": 50
+		},
+		{
+			"Item": "Desc_Rotor_C",
+			"Amount": 60
+		}
+	]
+}

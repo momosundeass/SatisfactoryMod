@@ -1,0 +1,23 @@
+//PneumaticFrackingMachine/Recipe_PneuMk1_NEW.Recipe_PneuMk1_NEW_C
+{
+    "$schema": "https://raw.githubusercontent.com/budak7273/ContentLib_Documentation/main/JsonSchemas/CL_Recipe.json",
+    "ClearIngredients": true,
+    "Ingredients": [
+			{
+				"Item": "Desc_Motor_C",
+				"Amount": 150
+			},
+			{
+				"Item": "Desc_SteelPlateReinforced_C",
+				"Amount": 200
+			},
+			{
+				"Item": "Desc_Cable_C",
+				"Amount": 200
+			},
+            {
+                "Item": "Desc_Ceramics_C",
+                "Amount": 240
+            }
+		]
+}

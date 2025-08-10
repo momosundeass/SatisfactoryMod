@@ -1,0 +1,24 @@
+{
+    "$schema": "https://raw.githubusercontent.com/budak7273/ContentLib_Documentation/main/JsonSchemas/CL_Recipe.json",
+    "Name": "Smelted Corn",
+    "OverrideCategory": "Bio Refinement",
+    "Ingredients": [
+        {
+            "Item": "Desc_FF_Crop_Corn_C",
+            "Amount": 3
+        }
+    ],
+    "Products": [
+        {
+            "Item": "Desc_Rubber_C",
+            "Amount": 3
+        }
+    ],
+    "ManufacturingDuration": 6,
+    "ProducedIn": [
+        "Build_SmelterMk1"
+    ],
+    "UnlockedBy": [
+        "Schematic_FF_Tier6_2_C"
+    ]
+}

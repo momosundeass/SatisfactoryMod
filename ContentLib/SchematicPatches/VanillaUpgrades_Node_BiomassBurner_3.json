@@ -1,0 +1,15 @@
+//VanillaUpgrades/Research/Nodes/Power/BiomassBurner/VanillaUpgrades_Node_BiomassBurner_3.VanillaUpgrades_Node_BiomassBurner_3_C
+{
+    "$schema": "https://raw.githubusercontent.com/budak7273/ContentLib_Documentation/main/JsonSchemas/CL_Schematic.json",
+    "ClearCost": true,
+    "Cost": [
+		{
+			"Item": "Desc_SpaceElevatorPart_2_C",
+			"Amount": 75
+		},
+		{
+			"Item": "Desc_Rotor_C",
+			"Amount": 90
+		}
+	]
+}

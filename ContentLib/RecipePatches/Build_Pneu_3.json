@@ -1,0 +1,27 @@
+//PneumaticFrackingMachine/Recipe_PneuMk3_NEW.Recipe_PneuMk3_NEW_C
+{
+    "$schema": "https://raw.githubusercontent.com/budak7273/ContentLib_Documentation/main/JsonSchemas/CL_Recipe.json",
+    "ClearIngredients": true,
+    "Ingredients": [
+        {
+			"Item": "Desc_LithiumBattery_C",
+			"Amount": 200
+		},
+		{
+			"Item": "Desc_TemporalProcessor_C",
+			"Amount": 100
+		},
+        {
+            "Item": "Desc_ModularFrameFused_C",
+            "Amount": 200
+        },
+        {
+			"Item": "Desc_QuantumOscillator_C",
+			"Amount": 100
+        },
+        {
+            "Item": "Desc_SyntheticSomersloop_C",
+            "Amount": 2
+        }
+    ]
+}

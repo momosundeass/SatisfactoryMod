@@ -1,0 +1,24 @@
+{
+    "$schema": "https://raw.githubusercontent.com/budak7273/ContentLib_Documentation/main/JsonSchemas/CL_Recipe.json",
+    "Name": "Crush Pumpkin",
+    "OverrideCategory": "Bio Refinement",
+    "Ingredients": [
+        {
+            "Item": "Desc_FF_Crop_Pumpkin_C",
+            "Amount": 2
+        }
+    ],
+    "Products": [
+        {
+            "Item": "Desc_FF_BiomassCapsule_C",
+            "Amount": 4
+        }
+    ],
+    "ManufacturingDuration": 6,
+    "ProducedIn": [
+        "Build_ConstructorMk1"
+    ],
+    "UnlockedBy": [
+        "Schematic_FF_Tier5_3_C"
+    ]
+}

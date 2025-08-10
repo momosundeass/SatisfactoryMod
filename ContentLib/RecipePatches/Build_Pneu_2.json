@@ -1,0 +1,23 @@
+//PneumaticFrackingMachine/Recipe_PneuMk2_NEW.Recipe_PneuMk2_NEW_C
+{
+    "$schema": "https://raw.githubusercontent.com/budak7273/ContentLib_Documentation/main/JsonSchemas/CL_Recipe.json",
+    "ClearIngredients": true,
+    "Ingredients": [
+        {
+			"Item": "Desc_Li_MotorLightweight_C",
+			"Amount": 450
+		},
+		{
+			"Item": "Desc_ComputerSuper_C",
+			"Amount": 160
+		},
+        {
+            "Item": "Desc_ModularFrameFused_C",
+            "Amount": 100
+        },
+        {
+            "Item": "Desc_ModularFrameLightweight_C",
+            "Amount": 70
+        }
+    ]
+}

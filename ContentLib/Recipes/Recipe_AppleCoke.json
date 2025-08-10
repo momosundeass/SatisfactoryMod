@@ -1,0 +1,28 @@
+{
+    "$schema": "https://raw.githubusercontent.com/budak7273/ContentLib_Documentation/main/JsonSchemas/CL_Recipe.json",
+    "Name": "Apple Blend Coke",
+    "OverrideCategory": "Bio Refinement",
+    "Ingredients": [
+        {
+            "Item": "Desc_Coal_C",
+            "Amount": 1
+        },
+        {
+            "Item": "Desc_FF_Crop_Apple_C",
+            "Amount": 3
+        }
+    ],
+    "Products": [
+        {
+            "Item": "Desc_PetroleumCoke_C",
+            "Amount": 3
+        }
+    ],
+    "ManufacturingDuration": 6,
+    "ProducedIn": [
+        "Build_FoundryMk1"
+    ],
+    "UnlockedBy": [
+        "Schematic_FF_Tier6_2_C"
+    ]
+}

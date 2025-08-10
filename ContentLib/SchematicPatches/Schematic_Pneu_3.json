@@ -1,0 +1,29 @@
+//PneumaticFrackingMachine/Schema_Mk3.Schema_Mk3_C
+{
+    "$schema": "https://raw.githubusercontent.com/budak7273/ContentLib_Documentation/main/JsonSchemas/CL_Schematic.json",
+    "Tier": 9,
+    "DependsOn": ["/PneumaticFrackingMachine/Schema_Mk2.Schema_Mk2_C"],
+    "ClearCost": true,
+    "Cost": [
+        {
+			"Item": "Desc_LithiumBattery_C",
+			"Amount": 1000
+		},
+		{
+			"Item": "Desc_TemporalProcessor_C",
+			"Amount": 800
+		},
+        {
+			"Item": "Desc_SpaceElevatorPart_L2_C",
+			"Amount": 10000
+        },
+        {
+			"Item": "Desc_QuantumOscillator_C",
+			"Amount": 1000
+        },
+        {
+            "Item": "Desc_SyntheticSomersloop_C",
+            "Amount": 12
+        }
+    ]
+}

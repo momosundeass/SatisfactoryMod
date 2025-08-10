@@ -1,0 +1,28 @@
+{
+    "$schema": "https://raw.githubusercontent.com/budak7273/ContentLib_Documentation/main/JsonSchemas/CL_Recipe.json",
+    "Name": "Carrot Brew",
+    "OverrideCategory": "Bio Refinement",
+    "Ingredients": [
+        {
+            "Item": "Desc_LiquidBiofuel_C",
+            "Amount": 1000
+        },
+        {
+            "Item": "Desc_FF_Crop_Carrot_C",
+            "Amount": 8
+        }
+    ],
+    "Products": [
+        {
+            "Item": "Desc_SulfuricAcid_C",
+            "Amount": 6000
+        }
+    ],
+    "ManufacturingDuration": 12,
+    "ProducedIn": [
+        "Build_Packager"
+    ],
+    "UnlockedBy": [
+        "Schematic_FF_Tier5_3_C"
+    ]
+}

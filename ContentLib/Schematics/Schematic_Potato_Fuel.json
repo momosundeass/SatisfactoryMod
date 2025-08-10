@@ -1,0 +1,7 @@
+{
+    "$schema": "https://raw.githubusercontent.com/budak7273/ContentLib_Documentation/main/JsonSchemas/CL_Schematic.json",
+    "Name" :  "Potato Fuel",
+    "Type": "Alternate",
+    "Recipes": ["Recipe_PotatoFuel"],
+    "DependsOn": ["Schematic_FF_Tier6_2_C"]
+}

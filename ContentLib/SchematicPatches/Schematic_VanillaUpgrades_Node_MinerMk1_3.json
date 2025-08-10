@@ -1,0 +1,15 @@
+//VanillaUpgrades/Research/Nodes/Extracting/MinerMk1/VanillaUpgrades_Node_MinerMk1_3.VanillaUpgrades_Node_MinerMk1_3_C
+{
+    "$schema": "https://raw.githubusercontent.com/budak7273/ContentLib_Documentation/main/JsonSchemas/CL_Schematic.json",
+    "ClearCost": true,
+    "Cost": [
+		{
+			"Item": "Desc_ModularFrame_C",
+			"Amount": 50
+		},
+		{
+			"Item": "Desc_SteelPipe_C",
+			"Amount": 50
+		}
+	]
+}

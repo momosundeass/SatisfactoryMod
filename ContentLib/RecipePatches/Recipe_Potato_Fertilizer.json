@@ -1,0 +1,15 @@
+//FicsitFarming/Recipes/Fertelizer/Recipe_Compost_Potato.Recipe_Compost_Potato_C
+{
+    "$schema": "https://raw.githubusercontent.com/budak7273/ContentLib_Documentation/main/JsonSchemas/CL_Recipe.json",
+    "ClearIngredients": true,
+    "Ingredients": [
+        {
+			"Item": "Desc_Water_C",
+			"Amount": 1000
+		},
+		{
+			"Item": "Desc_FF_Crop_Potato_C",
+			"Amount": 2
+		}
+    ]
+}
