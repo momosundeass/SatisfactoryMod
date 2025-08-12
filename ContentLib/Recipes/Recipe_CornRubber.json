@@ -5,13 +5,13 @@
     "Ingredients": [
         {
             "Item": "Desc_FF_Crop_Corn_C",
-            "Amount": 3
+            "Amount": 6
         }
     ],
     "Products": [
         {
             "Item": "Desc_Rubber_C",
-            "Amount": 3
+            "Amount": 2
         }
     ],
     "ManufacturingDuration": 6,

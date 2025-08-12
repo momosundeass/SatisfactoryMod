@@ -1,0 +1,28 @@
+{
+    "$schema": "https://raw.githubusercontent.com/budak7273/ContentLib_Documentation/main/JsonSchemas/CL_Recipe.json",
+    "Name": "Corn Nitrogen Brew",
+    "OverrideCategory": "Bio Refinement",
+    "Ingredients": [
+        {
+            "Item": "Desc_Stone_C",
+            "Amount": 3
+        },
+        {
+            "Item": "Desc_FF_Crop_Corn_C",
+            "Amount": 80
+        }
+    ],
+    "Products": [
+        {
+            "Item": "Desc_NitrogenGas_C",
+            "Amount": 120000
+        }
+    ],
+    "ManufacturingDuration": 60,
+    "ProducedIn": [
+        "Build_Blender"
+    ],
+    "UnlockedBy": [
+        "Schematic_FF_Tier7_1_C"
+    ]
+}

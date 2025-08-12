@@ -1,0 +1,30 @@
+{
+    "$schema": "https://raw.githubusercontent.com/budak7273/ContentLib_Documentation/main/JsonSchemas/CL_Recipe.json",
+    "Name": "Banana Potassium Extract",
+    "OverrideCategory": "Bio Refinement",
+    "Ingredients": [
+        {
+            "Item": "Desc_FicsiteIngot_C",
+            "Amount": 3
+        },
+        {
+            "Item": "Desc_FF_Crop_Banana_C",
+            "Amount": 9
+        }
+    ],
+    "Products": [
+        {
+            "Item": "Desc_Lithium_C",
+            "Amount": 12
+        }
+    ],
+    "VariablePowerConsumptionConstant": 50,
+    "VariablePowerConsumptionFactor": 450,
+    "ManufacturingDuration": 6,
+    "ProducedIn": [
+        "Build_Converter"
+    ],
+    "UnlockedBy": [
+        "Schematic_FF_Tier7_1_C"
+    ]
+}

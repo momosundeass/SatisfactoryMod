@@ -1,0 +1,24 @@
+{
+  "$schema": "https://raw.githubusercontent.com/budak7273/ContentLib_Documentation/main/JsonSchemas/CL_CDO.json",
+  "Class": "/FicsitFarming/Buildings/SeedExtractor/Build_FF_SeedExtractor.Build_FF_SeedExtractor_C",
+  "Edits": [
+    {
+      "Property": "mPowerOptions",
+      "Value": {
+			"mNormalPowerConsume": 5,
+			"mVariablePowerTime": 30,
+			"mMaxVariablePowerValue": 0,
+			"mDoesStoreCharge": false,
+			"mStoredCharge": 0,
+			"mMaxStoredCharge": 1000,
+			"mCurrentPowerCurvePercent": 0,
+			"mVariableTimer": 0,
+			"bHasPower": false
+		}
+    },
+	{
+		"Property": "mPowerConsumption",
+		"Value": 5
+	}
+  ]
+}

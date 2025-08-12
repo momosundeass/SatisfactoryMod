@@ -9,7 +9,7 @@
         },
         {
             "Item": "Desc_FF_WheatSeed_C",
-            "Amount": 80
+            "Amount": 60
         }
     ],
     "Products": [
@@ -18,7 +18,9 @@
             "Amount": 1
         }
     ],
-    "ManufacturingDuration": 5,
+    "VariablePowerConsumptionConstant": 100,
+    "VariablePowerConsumptionFactor": 500,
+    "ManufacturingDuration": 20,
     "ProducedIn": [
         "Build_Converter"
     ],

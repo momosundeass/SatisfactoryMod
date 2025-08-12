@@ -1,0 +1,36 @@
+{
+    "$schema": "https://raw.githubusercontent.com/budak7273/ContentLib_Documentation/main/JsonSchemas/CL_Recipe.json",
+    "Name": "Mycelia Seed Farming",
+    "OverrideCategory": "Bio Refinement",
+    "Ingredients": [
+        {
+            "Item": "Desc_Wood_C",
+            "Amount": 12
+        },
+        {
+            "Item": "Desc_Water_C",
+            "Amount": 6000
+        },
+        {
+            "Item": "Desc_FF_Crop_Pumpkin_C",
+            "Amount": 12
+        }
+    ],
+    "Products": [
+        {
+            "Item": "Desc_FF_MyceliaSeed_C",
+            "Amount": 48
+        },
+        {
+            "Item": "Desc_Water_C",
+            "Amount": 12000
+        }
+    ],
+    "ManufacturingDuration": 24,
+    "ProducedIn": [
+        "Build_FF_CookingHub_C"
+    ],
+    "UnlockedBy": [
+        "Schematic_FF_Tier5_3_C"
+    ]
+}

@@ -1,0 +1,19 @@
+//VanillaUpgrades/Research/Nodes/Manufacturing/CraftBench/VanillaUpgrades_Node_CraftBench_3.VanillaUpgrades_Node_CraftBench_3_C
+{
+    "$schema": "https://raw.githubusercontent.com/budak7273/ContentLib_Documentation/main/JsonSchemas/CL_Schematic.json",
+    "ClearCost": true,
+    "Cost": [
+		{
+			"Item": "Desc_ModularFrame_C",
+			"Amount": 100
+		},
+		{
+			"Item": "Desc_SteelPipe_C",
+			"Amount": 20
+		},
+		{
+			"Item": "Desc_CrystalShard_C",
+			"Amount": 1
+		}
+	]
+}

@@ -1,0 +1,28 @@
+{
+    "$schema": "https://raw.githubusercontent.com/budak7273/ContentLib_Documentation/main/JsonSchemas/CL_Recipe.json",
+    "Name": "Wheat Copper Extract",
+    "OverrideCategory": "Bio Refinement",
+    "Ingredients": [
+        {
+            "Item": "Desc_OreCopper_C",
+            "Amount": 12
+        },
+        {
+            "Item": "Desc_FF_Crop_Wheat_C",
+            "Amount": 6
+        }
+    ],
+    "Products": [
+        {
+            "Item": "Desc_CopperIngot_C",
+            "Amount": 24
+        }
+    ],
+    "ManufacturingDuration": 6,
+    "ProducedIn": [
+        "Build_FoundryMk1"
+    ],
+    "UnlockedBy": [
+        "Schematic_FF_Tier3_1_C"
+    ]
+}

@@ -1,0 +1,28 @@
+{
+    "$schema": "https://raw.githubusercontent.com/budak7273/ContentLib_Documentation/main/JsonSchemas/CL_Recipe.json",
+    "Name": "Compacted Corn Coal",
+    "OverrideCategory": "Bio Refinement",
+    "Ingredients": [
+        {
+            "Item": "Desc_Coal_C",
+            "Amount": 8
+        },
+        {
+            "Item": "Desc_FF_CornSeed_C",
+            "Amount": 30
+        }
+    ],
+    "Products": [
+        {
+            "Item": "Desc_CompactedCoal_C",
+            "Amount": 10
+        }
+    ],
+    "ManufacturingDuration": 20,
+    "ProducedIn": [
+        "Build_FoundryMk1"
+    ],
+    "UnlockedBy": [
+        "Research_Sulfur_CompactedCoal_C"
+    ]
+}

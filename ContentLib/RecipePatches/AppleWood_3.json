@@ -1,0 +1,11 @@
+//FicsitFarming/Recipes/Plots/Fertilized/Recipe_FF_Fert_Crop_Apple.Recipe_FF_Fert_Crop_Apple_C
+{
+    "$schema": "https://raw.githubusercontent.com/budak7273/ContentLib_Documentation/main/JsonSchemas/CL_Recipe.json",
+    "ClearProducts": false,
+    "Products": [
+        {
+            "Item": "Desc_Wood",
+            "Amount": 10
+        }
+    ]
+}

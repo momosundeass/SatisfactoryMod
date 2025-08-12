@@ -1,0 +1,28 @@
+{
+    "$schema": "https://raw.githubusercontent.com/budak7273/ContentLib_Documentation/main/JsonSchemas/CL_Recipe.json",
+    "Name": "Cheap Compacted Steel Ingot",
+    "OverrideCategory": "Ingots",
+    "Ingredients": [
+        {
+            "Item": "Desc_OreIron_C",
+            "Amount": 2
+        },
+        {
+            "Item": "Desc_CompactedCoal_C",
+            "Amount": 2
+        }
+    ],
+    "Products": [
+        {
+            "Item": "Desc_SteelIngot_C",
+            "Amount": 4
+        }
+    ],
+    "ManufacturingDuration": 24,
+    "ProducedIn": [
+        "Build_FoundryMk1"
+    ],
+    "UnlockedBy": [
+        "Research_Sulfur_CompactedCoal_C"
+    ]
+}

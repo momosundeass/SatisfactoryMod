@@ -1,0 +1,24 @@
+{
+  "$schema": "https://raw.githubusercontent.com/budak7273/ContentLib_Documentation/main/JsonSchemas/CL_CDO.json",
+  "Class": "/FicsitFarming/Buildings/Plots/Modules/Irrigation/Build_FF_PlotMod_Irrigation.Build_FF_PlotMod_Irrigation_C",
+  "Edits": [
+    {
+      "Property": "mPowerOptions",
+      "Value": {
+			"mNormalPowerConsume": 2,
+			"mVariablePowerTime": 30,
+			"mMaxVariablePowerValue": 0,
+			"mDoesStoreCharge": false,
+			"mStoredCharge": 0,
+			"mMaxStoredCharge": 1000,
+			"mCurrentPowerCurvePercent": 0,
+			"mVariableTimer": 0,
+			"bHasPower": false
+		}
+    },
+	{
+		"Property": "mPowerConsumption",
+		"Value": 2
+	}
+  ]
+}

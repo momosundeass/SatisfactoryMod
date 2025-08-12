@@ -1,0 +1,10 @@
+{
+  "$schema": "https://raw.githubusercontent.com/budak7273/ContentLib_Documentation/main/JsonSchemas/CL_CDO.json",
+  "Class": "/PneumaticFrackingMachine/Build_PneuMk3.Build_PneuMk3_C",
+  "Edits": [
+	{
+		"Property": "mPowerConsumption",
+		"Value": 2000
+	}
+  ]
+}
