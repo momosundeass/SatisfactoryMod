@@ -1,0 +1,32 @@
+{
+    "$schema": "https://raw.githubusercontent.com/budak7273/ContentLib_Documentation/main/JsonSchemas/CL_Recipe.json",
+    "Name": "Wheat Seeds Extraction",
+    "OverrideCategory": "Bio Refinement",
+    "Ingredients": [
+        {
+            "Item": "Desc_FF_Crop_Wheat_C",
+            "Amount": 1
+        },
+        {
+            "Item": "Desc_Water_C",
+            "Amount": 1000
+        }
+    ],
+    "Products": [
+        {
+            "Item": "Desc_FF_WheatSeed_C",
+            "Amount": 12
+        },
+        {
+            "Item": "Desc_LiquidBiofuel_C",
+            "Amount": 2000
+        }
+    ],
+    "ManufacturingDuration": 6,
+    "ProducedIn": [
+        "Build_Packager"
+    ],
+    "UnlockedBy": [
+        "Schematic_WheatSeed2"
+    ]
+}

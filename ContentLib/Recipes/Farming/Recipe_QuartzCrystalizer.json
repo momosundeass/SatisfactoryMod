@@ -1,0 +1,28 @@
+{
+    "$schema": "https://raw.githubusercontent.com/budak7273/ContentLib_Documentation/main/JsonSchemas/CL_Recipe.json",
+    "Name": "Quartz Crystalizer",
+    "OverrideCategory": "Bio Refinement",
+    "Ingredients": [
+        {
+            "Item": "Desc_Stone_C",
+            "Amount": 20
+        },
+        {
+            "Item": "Desc_LiquidBiofuel_C",
+            "Amount": 8000
+        }
+    ],
+    "Products": [
+        {
+            "Item": "Desc_RawQuartz_C",
+            "Amount": 20
+        }
+    ],
+    "ManufacturingDuration": 12,
+    "ProducedIn": [
+        "Build_OilRefinery"
+    ],
+    "UnlockedBy": [
+        "Schematic_FF_Tier5_3_C"
+    ]
+}

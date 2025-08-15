@@ -1,30 +1,32 @@
 {
     "$schema": "https://raw.githubusercontent.com/budak7273/ContentLib_Documentation/main/JsonSchemas/CL_Recipe.json",
-    "Name": "Potato Fuel",
+    "Name": "Corn Seeds Extraction",
     "OverrideCategory": "Bio Refinement",
     "Ingredients": [
         {
-            "Item": "Desc_HeavyOilResidue_C",
-            "Amount": 4000
+            "Item": "Desc_FF_Crop_Corn_C",
+            "Amount": 1
         },
         {
             "Item": "Desc_Water_C",
-            "Amount": 2000
-        },
-        {
-            "Item": "Desc_FF_Crop_Potato_C",
-            "Amount": 6
+            "Amount": 1000
         }
     ],
     "Products": [
         {
-            "Item": "Desc_LiquidFuel_C",
-            "Amount": 10000
+            "Item": "Desc_FF_CornSeed_C",
+            "Amount": 12
+        },
+        {
+            "Item": "Desc_LiquidBiofuel_C",
+            "Amount": 2000
         }
     ],
     "ManufacturingDuration": 6,
     "ProducedIn": [
-        "Build_Blender"
+        "Build_Packager"
     ],
-    "UnlockedBy": ["Schematic_Potato_Fuel"]
+    "UnlockedBy": [
+        "Schematic_CornSeed2"
+    ]
 }

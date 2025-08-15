@@ -1,0 +1,32 @@
+{
+    "$schema": "https://raw.githubusercontent.com/budak7273/ContentLib_Documentation/main/JsonSchemas/CL_Recipe.json",
+    "Name": "Compacted Seed (Potato)",
+    "OverrideCategory": "Bio Refinement",
+    "Ingredients": [
+        {
+            "Item": "Desc_FF_PotatoSeed_C",
+            "Amount": 60
+        },
+        {
+            "Item": "Desc_FF_CarrotSeed_C",
+            "Amount": 30
+        },
+        {
+            "Item": "Desc_Water_C",
+            "Amount": 200
+        }
+    ],
+    "Products": [
+        {
+            "Item": "Desc_FF_Dirt_C",
+            "Amount": 30
+        }
+    ],
+    "ManufacturingDuration": 6,
+    "ProducedIn": [
+        "Build_FF_CookingHub_C"
+    ],
+    "UnlockedBy": [
+        "Schematic_FF_Tier4_2_C"
+    ]
+}

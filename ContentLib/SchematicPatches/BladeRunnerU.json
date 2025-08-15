@@ -1,0 +1,6 @@
+//BladeRunnersUltimate/Schematics/Resourcesink_BladeRunnersUltimate.Resourcesink_BladeRunnersUltimate_C
+{
+    "$schema": "https://raw.githubusercontent.com/budak7273/ContentLib_Documentation/main/JsonSchemas/CL_Schematic.json",
+    "ClearItemsToGive": true,
+    "Recipes": ["Recipe_BladeRunnerU"]
+}

@@ -1,28 +1,32 @@
 {
     "$schema": "https://raw.githubusercontent.com/budak7273/ContentLib_Documentation/main/JsonSchemas/CL_Recipe.json",
-    "Name": "Carrot Brew",
+    "Name": "Bio Pure Quartz",
     "OverrideCategory": "Bio Refinement",
     "Ingredients": [
         {
-            "Item": "Desc_LiquidBiofuel_C",
-            "Amount": 1000
+            "Item": "Desc_RawQuartz_C",
+            "Amount": 24
         },
         {
-            "Item": "Desc_FF_Crop_Carrot_C",
-            "Amount": 8
+            "Item": "Desc_LiquidBiofuel_C",
+            "Amount": 4000
+        },
+        {
+            "Item": "Desc_Water_C",
+            "Amount": 8000
         }
     ],
     "Products": [
         {
-            "Item": "Desc_SulfuricAcid_C",
-            "Amount": 6000
+            "Item": "Desc_QuartzCrystal_C",
+            "Amount": 32
         }
     ],
-    "ManufacturingDuration": 12,
+    "ManufacturingDuration": 16,
     "ProducedIn": [
-        "Build_Packager"
+        "Build_Blender"
     ],
     "UnlockedBy": [
-        "Schematic_FF_Tier5_3_C"
+        "Schematic_BioPureQuartz"
     ]
 }

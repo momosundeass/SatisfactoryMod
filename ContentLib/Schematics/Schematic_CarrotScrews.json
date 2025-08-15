@@ -1,0 +1,7 @@
+{
+    "$schema": "https://raw.githubusercontent.com/budak7273/ContentLib_Documentation/main/JsonSchemas/CL_Schematic.json",
+    "Name" :  "Carrot Screw Casting",
+    "Type": "Alternate",
+    "Recipes": ["Recipe_CarrotScrews"],
+    "DependsOn": ["Schematic_FF_Tier2_2_C"]
+}

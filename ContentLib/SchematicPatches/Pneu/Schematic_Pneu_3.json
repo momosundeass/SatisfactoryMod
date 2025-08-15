@@ -11,11 +11,11 @@
 		},
 		{
 			"Item": "Desc_TemporalProcessor_C",
-			"Amount": 800
+			"Amount": 200
 		},
         {
 			"Item": "Desc_SpaceElevatorPart_L2_C",
-			"Amount": 10000
+			"Amount": 200
         },
         {
 			"Item": "Desc_QuantumOscillator_C",

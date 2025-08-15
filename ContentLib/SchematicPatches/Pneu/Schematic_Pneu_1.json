@@ -15,7 +15,10 @@
         {
             "Item": "Desc_Ceramics_C",
             "Amount": 2000
+        },
+        {
+            "Item": "Desc_CrystalShard",
+            "Amount": 20
         }
-
     ]
 }

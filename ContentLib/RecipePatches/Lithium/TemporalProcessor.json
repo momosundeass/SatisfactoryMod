@@ -1,0 +1,23 @@
+//Game/FactoryGame/Recipes/QuantumEncoder/Recipe_TemporalProcessor.Recipe_TemporalProcessor_C
+{
+    "$schema": "https://raw.githubusercontent.com/budak7273/ContentLib_Documentation/main/JsonSchemas/CL_Recipe.json",
+    "ClearIngredients": true,
+    "Ingredients": [
+        {
+            "Item": "Desc_TimeCrystal_C",
+            "Amount": 5
+        },
+        {
+            "Item": "Desc_ComputerSuper_C",
+            "Amount": 1
+        },
+        {
+            "Item": "Desc_SpaceElevatorPart_L2_C",
+            "Amount": 1
+        },
+        {
+            "Item": "Desc_QuantumEnergy_C",
+            "Amount": 25000
+        }
+    ]
+}

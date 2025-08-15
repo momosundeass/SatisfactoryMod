@@ -20,6 +20,10 @@
         {
             "Item": "Desc_ModularFrameLightweight_C",
             "Amount": 700
+        },
+        {
+            "Item": "Desc_CrystalShard",
+            "Amount": 30
         }
     ]
 }

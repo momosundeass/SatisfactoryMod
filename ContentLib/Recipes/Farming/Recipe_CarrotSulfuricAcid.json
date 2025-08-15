@@ -1,24 +1,28 @@
 {
     "$schema": "https://raw.githubusercontent.com/budak7273/ContentLib_Documentation/main/JsonSchemas/CL_Recipe.json",
-    "Name": "Smelted Corn",
+    "Name": "Carrot Brew",
     "OverrideCategory": "Bio Refinement",
     "Ingredients": [
         {
-            "Item": "Desc_FF_Crop_Corn_C",
-            "Amount": 6
+            "Item": "Desc_LiquidBiofuel_C",
+            "Amount": 500
+        },
+        {
+            "Item": "Desc_FF_Crop_Carrot_C",
+            "Amount": 4
         }
     ],
     "Products": [
         {
-            "Item": "Desc_Rubber_C",
-            "Amount": 2
+            "Item": "Desc_SulfuricAcid_C",
+            "Amount": 3000
         }
     ],
     "ManufacturingDuration": 6,
     "ProducedIn": [
-        "Build_SmelterMk1"
+        "Build_Packager"
     ],
     "UnlockedBy": [
-        "Schematic_FF_Tier6_2_C"
+        "Schematic_FF_Tier5_3_C"
     ]
 }

@@ -1,7 +1,7 @@
 {
     "$schema": "https://raw.githubusercontent.com/budak7273/ContentLib_Documentation/main/JsonSchemas/CL_Recipe.json",
     "Name": "Wheat Seeds",
-    "OverrideCategory": "Seed Extractor",
+    "OverrideCategory": "Bio Refinement",
     "Ingredients": [
         {
             "Item": "Desc_FF_Crop_Wheat_C",
@@ -11,10 +11,10 @@
     "Products": [
         {
             "Item": "Desc_FF_WheatSeed_C",
-            "Amount": 10
+            "Amount": 12
         }
     ],
-    "ManufacturingDuration": 5,
+    "ManufacturingDuration": 6,
     "ProducedIn": [
         "Build_ConstructorMk1"
     ],

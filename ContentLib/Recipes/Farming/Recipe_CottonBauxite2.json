@@ -1,0 +1,32 @@
+{
+    "$schema": "https://raw.githubusercontent.com/budak7273/ContentLib_Documentation/main/JsonSchemas/CL_Recipe.json",
+    "Name": "Bauxite Deposit",
+    "OverrideCategory": "Bio Refinement",
+    "Ingredients": [
+        {
+            "Item": "Desc_OreIron_C",
+            "Amount": 5
+        },
+        {
+            "Item": "Desc_FF_Crop_Cotton_C",
+            "Amount": 9
+        },
+        {
+            "Item": "Desc_HeavyOilResidue_C",
+            "Amount": 1000
+        }
+    ],
+    "Products": [
+        {
+            "Item": "Desc_OreBauxite_C",
+            "Amount": 4
+        }
+    ],
+    "ManufacturingDuration": 6,
+    "ProducedIn": [
+        "Build_Blender"
+    ],
+    "UnlockedBy": [
+        "Schematic_CottonBauxite2"
+    ]
+}

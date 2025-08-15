@@ -1,28 +1,28 @@
 {
     "$schema": "https://raw.githubusercontent.com/budak7273/ContentLib_Documentation/main/JsonSchemas/CL_Recipe.json",
-    "Name": "Compacted Corn Coal",
+    "Name": "Carrot Screw Casting",
     "OverrideCategory": "Bio Refinement",
     "Ingredients": [
         {
-            "Item": "Desc_Coal_C",
-            "Amount": 8
+            "Item": "Desc_IronIngot_C",
+            "Amount": 10
         },
         {
-            "Item": "Desc_FF_CornSeed_C",
-            "Amount": 30
+            "Item": "Desc_FF_Crop_Carrot_C",
+            "Amount": 12
         }
     ],
     "Products": [
         {
-            "Item": "Desc_CompactedCoal_C",
-            "Amount": 10
+            "Item": "Desc_IronScrew_C",
+            "Amount": 54
         }
     ],
-    "ManufacturingDuration": 20,
+    "ManufacturingDuration": 12,
     "ProducedIn": [
         "Build_FoundryMk1"
     ],
     "UnlockedBy": [
-        "Research_Sulfur_CompactedCoal_C"
+        "Schematic_CarrotScrews"
     ]
 }

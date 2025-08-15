@@ -1,0 +1,27 @@
+{
+    "$schema": "https://raw.githubusercontent.com/budak7273/ContentLib_Documentation/main/JsonSchemas/CL_Recipe.json",
+    "Name": "Assembly Director System",
+    "Ingredients": [
+        {
+            "Item": "Desc_ComputerSuper_C",
+            "Amount": 1
+        },
+        {
+            "Item": "Desc_SpaceElevatorPart_L1_C",
+            "Amount": 1
+        }
+    ],
+    "Products": [
+        {
+            "Item": "Desc_SpaceElevatorPart_7_C",
+            "Amount": 1
+        }
+    ],
+    "ManufacturingDuration": 6,
+    "ProducedIn": [
+        "Build_AssemblerMk1"
+    ],
+    "UnlockedBy": [
+        "Schematic_8-Li_C"
+    ]
+}

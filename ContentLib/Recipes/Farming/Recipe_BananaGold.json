@@ -13,24 +13,24 @@
         },
         {
             "Item": "Desc_FF_Crop_Banana_C",
-            "Amount": 12
+            "Amount": 9
         }
     ],
     "Products": [
         {
             "Item": "Desc_GoldIngot_C",
-            "Amount": 9
+            "Amount": 10
         },
         {
             "Item": "Desc_Water_C",
             "Amount": 3000
         }
     ],
-    "ManufacturingDuration": 6,
+    "ManufacturingDuration": 12,
     "ProducedIn": [
         "Build_Blender"
     ],
     "UnlockedBy": [
-        "Schematic_Banana_Gold"
+        "Schematic_BananaGold"
     ]
 }
