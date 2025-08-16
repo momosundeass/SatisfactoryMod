@@ -1,6 +1,8 @@
+
+from Lib import recipe
+from Lib import schematic
+from Lib import cdo
 import json
-import recipe
-import schematic
 import os
 
 def ToJson(obj, path):
@@ -24,8 +26,8 @@ def ToJson(obj, path):
 
 class MyEncoder(json.JSONEncoder):
         def default(self, obj):
-            if isinstance(obj, recipe.Recipe):
-                return obj.ToJson()
-            if isinstance(obj, schematic.Schematic):
+            if isinstance(obj, recipe.Recipe)\
+            or isinstance(obj, schematic.Schematic)\
+            or isinstance(obj, cdo.CDO):
                 return obj.ToJson()
             return json.JSONEncoder.default(self, obj)

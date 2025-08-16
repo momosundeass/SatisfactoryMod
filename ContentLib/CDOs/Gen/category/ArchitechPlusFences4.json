@@ -1,0 +1,11 @@
+{
+    "isPatch": false,
+    "Class": "/Architecture/Fences/FenceMod/Desc_ModernRailing_Corner.Desc_ModernRailing_Corner_C",
+    "ID": "ArchitechPlusFences4",
+    "Edits": [
+        {
+            "Property": "mCategory",
+            "Value": "/Game/FactoryGame/Interface/UI/InGame/BuildMenu/BuildCategories/BC_Decor.BC_Decor_C"
+        }
+    ]
+}

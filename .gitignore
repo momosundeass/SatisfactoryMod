@@ -2,3 +2,7 @@ Generative/__pycache__/
 ContentLib/Schematics/Gen/
 ContentLib/Recipes/Gen/
 ContentLib/RecipePatches/Gen/
+Generative/Lib/__pycache__/
+ContentLib/SchematicPatches/Gen/MamPowerShard/Schematic_Converter2.json
+ContentLib/SchematicPatches/Gen/
+ContentLib/CDOs/Gen/category/ArchitechPlusFences0.json

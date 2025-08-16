@@ -1,7 +1,7 @@
-from machine import Machine
-from schematic import Schematic
-import mod
-import jsonGen
+from Lib.machine import Machine
+from Lib.schematic import Schematic
+from Lib import mod
+from Lib import jsonGen
 
 class Recipe:
     def __init__(self, id):
@@ -18,25 +18,20 @@ class Recipe:
         self.OverrideCategory = category
         return self
     
-    def Ingredients(self, items, patch=None):
+    def Ingredients(self, *items, patch=None):
         if patch is not None:
             self.ClearIngredients = patch
-            isPatch = True
-        
-        if type(items) != list:
-            self.Ingredients = [items]
-            return self
+            self.isPatch = True
+
         self.Ingredients = items
         return self
     
-    def Products(self, items, patch=None):
+    def Products(self, *items, patch=None):
         if patch is not None:
             self.ClearProducts = patch
-            isPatch = True
-        
-        if type(items) != list:
-            self.Products = [items]
-            return self
+            self.isPatch = True
+
+
         self.Products = items
         return self
     
@@ -51,13 +46,18 @@ class Recipe:
             self.ProducedIn = [machine]
         return self
 
+    def VarPower(self, constant:int, factor:int):
+        self.VariablePowerConsumptionConstant = constant
+        self.VariablePowerConsumptionFactor = factor
+        return self
+
     def Unlock(self, schematic:str):
         self.UnlockedBy = [schematic]
         return self
 
-    def PatchAt(self, content:str):
+    def PatchAt(self, assetPath:str):
         self.isPatch = True 
-        self.patch = content
+        self.patch = assetPath
         return self
 
     def Alternate(self, dependOn):
@@ -68,11 +68,13 @@ class Recipe:
         if "Ingredients" in self.__dict__:
             RawIngredients = []
             for i in self.Ingredients:
+                i.ItemPerMinute(self)
                 RawIngredients.append(i.ToJson())
             self.Ingredients = RawIngredients
         if "Products" in self.__dict__:
             RawProducts = []
             for i in self.Products:
+                i.ItemPerMinute(self)
                 RawProducts.append(i.ToJson())
             self.Products = RawProducts
         return self.__dict__

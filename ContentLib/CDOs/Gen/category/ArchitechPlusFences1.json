@@ -1,0 +1,11 @@
+{
+    "isPatch": false,
+    "Class": "/Architecture02/Fences/FenceInd_4M/Desc_FenceInd_4M.Desc_FenceInd_4M_C",
+    "ID": "ArchitechPlusFences1",
+    "Edits": [
+        {
+            "Property": "mCategory",
+            "Value": "/Game/FactoryGame/Interface/UI/InGame/BuildMenu/BuildCategories/BC_Decor.BC_Decor_C"
+        }
+    ]
+}

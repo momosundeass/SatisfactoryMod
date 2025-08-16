@@ -1,0 +1,20 @@
+{
+  "$schema": "https://raw.githubusercontent.com/budak7273/ContentLib_Documentation/main/JsonSchemas/CL_VisualKit.json",
+  "Mesh": "/Game/FactoryGame/Resource/Parts/PackagedWater/SM_PackedWater_01.SM_PackedWater_01",
+  "BigIcon": "wheatseedoil_512",
+  "SmallIcon": "wheatseedoil_256",
+  "FluidColor":
+  {
+    "r": 249,
+    "g": 224,
+    "b": 0,
+    "a": 255
+  },
+  "GasColor":
+  {
+    "r": 249,
+    "g": 224,
+    "b": 0,
+    "a": 255
+  }
+}

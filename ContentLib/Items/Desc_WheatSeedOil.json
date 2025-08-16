@@ -1,0 +1,9 @@
+{
+  "$schema": "https://raw.githubusercontent.com/budak7273/ContentLib_Documentation/main/JsonSchemas/CL_Item.json",
+  "Name": "Wheat Seed Oil",
+  "VisualKit": "Kit_WheatSeedOil",
+  "Form": "Liquid",
+  "StackSize": "Fluid",
+  "Description": "Oil extraction from wheat seeds",
+  "Category": "Oil"
+}

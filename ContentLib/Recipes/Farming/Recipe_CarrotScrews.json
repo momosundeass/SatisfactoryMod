@@ -5,11 +5,11 @@
     "Ingredients": [
         {
             "Item": "Desc_IronIngot_C",
-            "Amount": 10
+            "Amount": 12
         },
         {
             "Item": "Desc_FF_Crop_Carrot_C",
-            "Amount": 12
+            "Amount": 6
         }
     ],
     "Products": [

@@ -1,0 +1,11 @@
+{
+    "isPatch": false,
+    "Class": "/Architecture/Fences/FenceInd_Int/Desc_IndustrialRailing_Int_Corner.Desc_IndustrialRailing_Int_Corner_C",
+    "ID": "ArchitechPlusFences3",
+    "Edits": [
+        {
+            "Property": "mCategory",
+            "Value": "/Game/FactoryGame/Interface/UI/InGame/BuildMenu/BuildCategories/BC_Decor.BC_Decor_C"
+        }
+    ]
+}
